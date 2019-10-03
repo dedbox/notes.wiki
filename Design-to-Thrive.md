@@ -23,7 +23,9 @@ Five type of online groups people have paid the author to create:
   - failure is cheap -- restart and try again
   - learn how to design and participate in successful communities
 
-## RIBS: the four elements necessary for long-term success
+## RIBS
+
+The four elements necessary for long-term success:
 
 - **R**emuneration
 - **I**nfluence
@@ -46,3 +48,13 @@ network unless there is a clear benefit for doing so.
 ### Significance
 
 > [I]n order for a community to be successful it has to be seen as significant. It has to be respected.
+
+## Social Networks vs. Online Communities
+
+| Social Networks | Online Communities |
+|-----------------|--------------------|
+| Each user is the center of their own universe. | All users commit to "a core set of interests, values, and communication practices." |
+| Relationships are "direct, one to one, and dyadic." | Relationships are "richer, more complex, and more predictable." |
+| May contain multiple overlapping groups. | Comprises a single group. |
+| Secondary connections are weaker. | Secondary connections are stronger. |
+| Primary contact is harder. | Primary contact is easier. |

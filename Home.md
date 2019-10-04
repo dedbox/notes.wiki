@@ -2,7 +2,7 @@ Welcome to the notes wiki!
 
 # Writing
 
-- [[Staging Area]] :: A scratch pad for work in progress
+**[[Staging Area]]** -- A scratch pad for work in progress
 
 # Reading
 

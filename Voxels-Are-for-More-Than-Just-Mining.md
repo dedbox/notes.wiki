@@ -6,7 +6,7 @@ A paper titled *[String Diagrams for Assembly Planning](https://arxiv.org/abs/19
 
 There's more to it than that, but the Minecraft mod is what caught my attention.
 
-The paper also cites another paper, *[Minecraft as an experimental world for ai in robotics](https://www.aaai.org/ocs/index.php/FSS/FSS15/paper/viewPDFInterstitial/11725/11518)*. This one argues that using their MineCraft mod⁠—*BurlapCraft*⁠—as a research platform reduces the cost of experimenting with artificial intelligence for robots in three ways:
+The paper also cites another paper, *[Minecraft as an experimental world for ai in robotics](https://www.aaai.org/ocs/index.php/FSS/FSS15/paper/viewPDFInterstitial/11725/11518)*. This one argues that using their Minecraft mod⁠—*BurlapCraft*⁠—as a research platform reduces the cost of experimenting with artificial intelligence for robots in three ways:
 
 1. Working in voxel space simplifies the development of experiments.
 2. Domain-specific functionality is integrated into the environment.

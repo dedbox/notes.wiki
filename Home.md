@@ -6,4 +6,10 @@ Welcome to the notes wiki!
 
 # Reading
 
+**Books**
+
 - [[Design to Thrive]]
+
+**Papers**
+
+- [[3D line voxelization and connectivity control]]

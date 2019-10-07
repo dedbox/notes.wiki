@@ -1,8 +1,8 @@
-A *micro-DSL* is a macro or small set of macros bound within a restricted scope. Micro-DSLs offer many of the benefits of meta-programming, but for a fraction of the cost. Thinking about macros as small, local program transformations is a safe and easy way to start meta-programming.
+Micro-DSLs are an entry-level technique for would-be meta-programmers. Organizing macros as small, local program transformations not only provides an easy way to get started, it also serves as a framework for bootstrapping into more substantial meta-programming techniques. A *micro-DSL* is a macro or small set of macros designed for use in a restricted scope.
 
 # Meta-programming Is Hard... Until It Isn't
 
-The learning curve seems steep at first. Once the underlying principles become clear, the learning curve evaporates. Hence, we ought to strive understand those core principles as quickly possible.
+The learning curve seems steep at first. Once the underlying principles become clear, the learning curve evaporates. Hence, we should strive understand those core principles as early as possible.
 
 # What Is a Micro-DSL?
 
@@ -34,5 +34,10 @@ A local macro
 A small set of macros
 
 # The Costs And Benefits of Meta-Programming
+
+Two kinds of macros:
+
+- code generation
+- code analysis
 
 # Safe and Easy Program Transformations

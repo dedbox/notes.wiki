@@ -9,8 +9,26 @@ The learning curve seems steep at first. Once the underlying principles become c
 A local macro
  
 ```racket
-(define-syntax-rule (twice f x ...)
-  (f (f x ...)))
+(define-syntax-rule (define-colors [name R G B] ...)
+  (define-values (name ...) (values (list R G B) ...)))
+
+(define-colors
+  ;;       R G B
+  [black   0 0 0]
+  [red     1 0 0]
+  [green   0 1 0]
+  [blue    0 0 1]
+  [cyan    0 1 1]
+  [magenta 1 0 1]
+  [yellow  1 1 0]
+  [white   1 1 1])
+```
+
+```racket
+> red
+'(1 0 0)
+> blue
+'(0 0 1)
 ```
 
 A small set of macros

@@ -1,8 +1,4 @@
-Micro-DSLs are an entry-level technique for would-be meta-programmers. Organizing macros as small, local program transformations not only provides an easy way to get started, it also serves as a framework for bootstrapping into more substantial meta-programming techniques. A *micro-DSL* is a macro or small set of macros designed for use in a restricted scope.
-
-# Meta-programming Is Hard... Until It Isn't
-
-The learning curve seems steep at first. Once the underlying principles become clear, the learning curve evaporates. Hence, we should strive understand those core principles as early as possible.
+Micro-DSLs are small programming languages specialized to the development of a particular application. Micro-DSLs are more specialized than DSLs which cover a whole application domain.
 
 # What Is a Micro-DSL?
 
@@ -31,7 +27,22 @@ A local macro
 '(0 0 1)
 ```
 
-A small set of macros
+A function and a macro
+
+```racket
+(define (info msg . args)
+  (when verbose? (displayln (format "info: ~a" (apply format msg args)))))
+
+(define config (new gl-config%))
+
+(define-syntax-rule (send-config/info name expr)
+  (let ([val expr]) (info "~a ~a" 'name val) (send config name val)))
+
+(send-config/info set-double-buffered #t)
+(send-config/info set-depth-size      24)
+(send-config/info set-stencil-size     0)
+(send-config/info set-multisample-size 0)
+```
 
 # The Costs And Benefits of Meta-Programming
 

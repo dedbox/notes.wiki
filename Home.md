@@ -2,7 +2,9 @@ Welcome to the notes wiki!
 
 # Writing
 
-**[[Staging Area]]** -- A scratch pad for work in progress
+- [[Voxels Are for More Than Just Mining]]
+
+- [[Micro-DSLs :: Seize the Means of Construction!]]
 
 # Reading
 

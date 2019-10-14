@@ -1,0 +1,45 @@
+# What Is Flow?
+
+Flow is a relation between space and time.
+
+```
+Flow φᵗ(x) = f(x,t)
+```
+
+## 0-D Flow
+
+A zero-dimensional flow, or *0-flow*, is a *value*.
+
+```
+φ⁰ = f|x=C1,t=C2
+```
+For all time and space, 0-flow is constant.
+
+## 1-D Flow
+
+A one-dimentional flow, or *1-flow*, is a *unary function*.
+
+```
+φ¹(x₁,t) = f(t;x₁=C₁) ∪ f(x₁;t=C₂)
+```
+
+In practice, either `x₁` or `t` is fixed.
+
+When `x₁` = `C₁` a constant, 1-flow `f(t;x=C₁)` characterizes a fixed point in space as time passes.
+
+When `t` = `C₂` a constant, 1-flow `f(x=x₁;t=C₂)` characterizes a line at a fixed point in time.
+
+## 2-D Flow
+
+A two-dimensional flow, or *2-flow*, is a *binary function*. at any point on a line, 2-flow
+varies as time passes.
+
+A 3-dimensional flow is a /ternary function/: at any point on a plane, 3-flow
+varies as time passes.
+
+...
+
+An N-dimensional flow is an /N-ary function/: at any point in an
+(N-1)-dimensional hypercube, N-flow varies as time passes.
+
+A space has a fixed (but unbounded) number of dimensions. Let *N* be the number of . Each position in the continuum of space can be uniquely identified by a vector of N-1 real numbers. Time, on the other hand, is at most linear; it either remains constant or progresses monotonically in one direction or the other. Time is an index into a continuum of (N-1)-dimensional spaces.

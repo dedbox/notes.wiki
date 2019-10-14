@@ -2,6 +2,12 @@ Welcome to the notes wiki!
 
 # Writing
 
+## Data Economics
+
+- [[What's a FLOP Worth These Days?]]
+
+- [[When the Map Becomes the Territory :: Establishing New Data Markets via Gamification]]
+
 ## Graphics
 
 - [[The OpenGL Math Library]]

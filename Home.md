@@ -4,7 +4,7 @@ Welcome to the notes wiki!
 
 ## Data Economics
 
-- [[What's a FLOP Worth These Days?]]
+- [[What's a FLOP Worth?]]
 
 - [[When the Map Becomes the Territory :: Establishing New Data Markets via Gamification]]
 

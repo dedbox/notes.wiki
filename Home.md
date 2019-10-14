@@ -62,7 +62,9 @@ Welcome to the notes wiki!
 
 ### Language-Oriented Programming
 
-- [[A Simply-Typed Racket]]
+- [[A #lang Primer]]
+
+- [[Simply-Typed Racket]]
 
 # Reading
 

@@ -4,9 +4,15 @@ Welcome to the notes wiki!
 
 ## Data Economics
 
+### Social Computing
+
 - [[What's a FLOP Worth?]]
 
 - [[When the Map Becomes the Territory :: Establishing New Data Markets via Gamification]]
+
+### Data Flow
+
+- [[Where Code Meets Data :: The Art and Science of Dataflow Programming]]
 
 ## Graphics
 

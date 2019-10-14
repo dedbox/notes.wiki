@@ -4,11 +4,65 @@ Welcome to the notes wiki!
 
 ## Graphics
 
+- [[The OpenGL Math Library]]
+
+- [[The #lang graphics-engine Primer]]
+
 - [[Voxels Are for More Than Just Mining]]
 
-## Meta-Programming
+- [[Voxel-Space Programming]]
+
+## Functional Racket
+
+- [[Curry, Compose, Conjoin, Apply]]
+
+- [[Multi-Valued Expressions]]
+
+- [[Pattern Matching]]
+
+- [[Custom Printing and Equality Checks]]
+
+## Racket Meta-Programming
+
+### Pattern-based Macros
 
 - [[Micro-DSLs :: Seize the Means of Construction!]]
+
+### Procedural Macros
+
+- [[Syntax Objects]]
+
+- [[syntax-parse and Optional Patterns]]
+
+#### First-Order Macros
+
+- [[Transformer Bindings]]
+
+- [[Syntax Transformers]]
+
+- [[Compile-Time Structs]]
+
+#### Higher-Order Macros
+
+- [[Macro Generation :: Just Another Kind of Term Rewriting]]
+
+- [[Syntax Parameters]]
+
+- [[Scopes and Module Boundaries]]
+
+### Whole-Program Transformations
+
+- [[Module-Level Keywords]]
+
+- [[Algebraic Data Types]]
+
+- [[Exhaustivity Checks]]
+
+- [[Totality Checks]]
+
+### Language-Oriented Programming
+
+- [[A Simply-Typed Racket]]
 
 # Reading
 

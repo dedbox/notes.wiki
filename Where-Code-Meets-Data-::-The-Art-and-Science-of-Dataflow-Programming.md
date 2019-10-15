@@ -3,36 +3,38 @@
 Flow is a relation between space and time.
 
 ```
-Flow φᵗ(x) = f(x,t)
+Flow φᴺ(x) = f(x,t)
 ```
 
-## 0-D Flow
+## Zero-Dimensional Flow
 
-A zero-dimensional flow, or *0-flow*, is a *value*.
+A *0-flow* is a value.
 
 ```
-φ⁰ = f|x=C1,t=C2
+φ⁰ = f|x=C₁,t=C₂
 ```
 For all time and space, 0-flow is constant.
 
-## 1-D Flow
+## One-Dimensional Flow
 
-A one-dimentional flow, or *1-flow*, is a *unary function*.
+A *1-flow* is a unary function.
 
 ```
 φ¹(x₁,t) = f(t;x₁=C₁) ∪ f(x₁;t=C₂)
 ```
 
-In practice, either `x₁` or `t` is fixed.
+In practice, either `x₁` or `t` is fixed. When `x₁`=`C₁` a constant, 1-flow `f(t;x₁=C₁)` characterizes the passage of time at the fixed point `x₁`=`C₁` in a one-dimensional space. When `t`=`C₂` a constant, 1-flow `f(x₁;t=C₂)` characterizes all the points in a one-dimensional space at the fixed time `t`=`C₂`.
 
-When `x₁` = `C₁` a constant, 1-flow `f(t;x=C₁)` characterizes a fixed point in space as time passes.
+## Two-Dimensional Flow
 
-When `t` = `C₂` a constant, 1-flow `f(x=x₁;t=C₂)` characterizes a line at a fixed point in time.
+A *2-flow* is a binary function.
 
-## 2-D Flow
+```
+φ²(x₁,x₂,t) = f(t;x₁=C₁,x₂=C₂) ∪ f(x₁,x₂;t=C₃)
+```
 
-A two-dimensional flow, or *2-flow*, is a *binary function*. at any point on a line, 2-flow
-varies as time passes.
+When `x₁`,`x₂`=`C₁`,`C₂` constants, 2-flow `f(t;x₁=C₁,x₂=C₂)` characterizes a line through space as time passes.
+at any point on a line, 2-flow varies as time passes.
 
 A 3-dimensional flow is a /ternary function/: at any point on a plane, 3-flow
 varies as time passes.

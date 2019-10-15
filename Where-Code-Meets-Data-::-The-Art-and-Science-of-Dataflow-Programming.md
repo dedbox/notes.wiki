@@ -2,8 +2,22 @@
 
 Flow is a relation between space and time.
 
+https://en.wikipedia.org/wiki/Flux
+
+## A Precise Definition
+
+At a point `x`=`(x₁,x₂,…,xₙ)` and a time 
+
 ```
-Flow φᴺ(x,t) = f(x;t) ∪ f(t;x)
+φᴺ = f(x,t)
+```
+
+where `x` is a point in an `N`-dimensional space and `t` is a scalar value, like an integer or a real number.
+
+In practice, either `x` or `t` is fixed while the other varies.
+
+```
+φᴺ = f(x;t) ∪ f(t;x)
 ```
 
 ## Zero-Dimensional Flow
@@ -23,7 +37,7 @@ A *1-flow* is a unary function.
 φ¹(x₁,t) = f(t;x₁=C₁) ∪ f(x₁;t=C₂)
 ```
 
-In practice, either `x₁` or `t` is fixed. When `x₁`=`C₁` a constant, 1-flow `f(t;x₁=C₁)` characterizes the passage of time at the fixed point `x₁`=`C₁` in a one-dimensional space. When `t`=`C₂` a constant, 1-flow `f(x₁;t=C₂)` characterizes all the points in a one-dimensional space at the fixed time `t`=`C₂`.
+ When `x₁`=`C₁` a constant, 1-flow `f(t;x₁=C₁)` characterizes the passage of time at the fixed point `x₁`=`C₁` in a one-dimensional space. When `t`=`C₂` a constant, 1-flow `f(x₁;t=C₂)` characterizes all the points in a one-dimensional space at the fixed time `t`=`C₂`.
 
 ## Two-Dimensional Flow
 

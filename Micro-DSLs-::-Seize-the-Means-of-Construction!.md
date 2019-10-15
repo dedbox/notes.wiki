@@ -51,9 +51,7 @@ Two kinds of macros:
 - code generation
 - code analysis
 
-# Safe and Easy Program Transformations
-
-# Clean Code Generation
+## Ex: Generating Procedures
 
 Original, no macros:
 

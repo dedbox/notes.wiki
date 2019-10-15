@@ -83,4 +83,4 @@ There's a cleaner way:
   [set-position! position x     y      (^ x y)])
 ```
 
-This is about as clean as the manual code *wout* any duplication.
+This is about as clean as the manual code *without* any duplication.

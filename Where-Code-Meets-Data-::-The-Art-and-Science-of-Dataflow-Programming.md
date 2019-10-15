@@ -3,7 +3,7 @@
 Flow is a relation between space and time.
 
 ```
-Flow φᴺ(x) = f(x,t)
+Flow φᴺ(x,t) = f(x;t) ∪ f(t;x)
 ```
 
 ## Zero-Dimensional Flow

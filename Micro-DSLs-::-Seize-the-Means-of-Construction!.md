@@ -52,3 +52,35 @@ Two kinds of macros:
 - code analysis
 
 # Safe and Easy Program Transformations
+
+# Clean Code Generation
+
+Original, no macros:
+
+```racket
+(define-values (set-center! set-position!)
+  (let ([proc (λ (f a b) (set! target (f a b)))])
+    (values (λ (width height) (^/ (^ width height) 2))
+            (λ (x y) (^ x y)))))
+```
+
+It works and its DRY, but it's harder to read than if we'd just typed everything out:
+
+```racket
+(define (set-center! width height) (set! center (^/ (^ width height) 2)))
+(define (set-position! x y) (set! position (^ x y)))
+```
+
+There's a cleaner way:
+
+```racket
+(define-syntax-rule (define-setters [name var a b val-expr] ...)
+  (begin (define (name a b) (set! var val-expr)) ...))
+
+(define-setters
+  ;; name        var      a     b      val-expr
+  [set-center!   center   width height (^/ (^ width height) 2)]
+  [set-position! position x     y      (^ x y)])
+```
+
+This is about as clean as the manual code *and* has no duplicated parts.

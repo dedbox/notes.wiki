@@ -2,6 +2,10 @@ Welcome to the notes wiki!
 
 # Writing
 
+## Online Communities
+
+- [[Staking Claims :: An Essay on the Nature and Significance of Software Community-Building]]
+
 ## Data Economics
 
 ### Social Computing

@@ -60,6 +60,8 @@ Welcome to the notes wiki!
 
 #### Higher-Order Macros
 
+- [[Recursive Macros :: Inside #lang GLSL]]
+
 - [[Macro Generation :: Just Another Kind of Term Rewriting]]
 
 - [[Syntax Parameters]]
@@ -81,6 +83,10 @@ Welcome to the notes wiki!
 - [[A #lang Primer]]
 
 - [[Simply-Typed Racket]]
+
+- [[Recur, Eval, Co-Recur :: DSLs for Data Formats]]
+
+## SCD
 
 # Reading
 

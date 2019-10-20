@@ -20,9 +20,11 @@ Welcome to the notes wiki!
 
 ## Graphics
 
-- [[The OpenGL Math Library]]
-
 - [[The #lang graphics-engine Primer]]
+
+- [[#lang glsl]]
+
+- [[The OpenGL Math Library]]
 
 - [[Voxels Are for More Than Just Mining]]
 

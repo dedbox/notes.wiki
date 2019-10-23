@@ -2,6 +2,11 @@ Welcome to the notes wiki!
 
 # Writing
 
+## Philosophy of Programming
+
+- [[Program vs. Process :: The World is Not a Document]]
+- [[The Coder's Journey :: Programming is Like Martial Arts]]
+
 ## Online Communities
 
 - [[Staking Claims :: An Essay on the Nature and Significance of Software Community-Building]]

@@ -22,7 +22,7 @@ Welcome to the notes wiki!
 
 ## Graphics
 
-- [[The #lang graphics-engine Primer]]
+- [[#lang graphics-engine]]
 - [[The OpenGL Shader Library 4.5 (GLSL)]]
 - [[The OpenGL Math Library (GML)]]
 - [[Voxels Are for More Than Just Mining]]

@@ -73,6 +73,7 @@ Welcome to the notes wiki!
 - [[Simply-Typed Racket]]
 - [[Recur, Eval, Co-Recur :: DSLs for Data Formats]]
 - [[Like Bread and Butter :: #%module-begin and local-require]]
+- [[Meta-Languages Make a Mean Module Mix-in]]
 
 ## SCD
 

@@ -25,9 +25,14 @@ Welcome to the notes wiki!
 
 - [[#lang graphics-engine]]
 - [[The OpenGL Shader Library 4.5 (GLSL)]]
-- [[The OpenGL Math Library (GML)]]
 - [[Voxels Are for More Than Just Mining]]
 - [[Voxel-Space Programming]]
+
+### The OpenGL Math Library (GLM)
+
+- [[GLM for Racket Is Pretty Fast]]
+- [[Getting Started with GLM]]
+- [[Making GLM Faster]]
 
 ## Functional Racket
 

@@ -8,7 +8,7 @@ Welcome to the notes wiki!
 - [[The Coder's Journey :: Programming Languages Are like Martial Arts]]
 - [[The Documentation Divide :: Separating the Beginners from the Experts]]
 - [[Staking Claims :: An Essay on the Nature and Significance of Software Community-Building]]
-- [[Visual Alignment via Whitespace Edits]]
+- [[Dynamic Visual Alignment via Whitespace Edits]]
 
 ## Data Economics
 
